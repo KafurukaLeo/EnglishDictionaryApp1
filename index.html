@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Dictionary App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="app-title">📚 Dictionary</h1>
+                <p class="app-subtitle">Explore the English Language</p>
+            </div>
+        </header>
+
+        <!-- Search Section -->
+        <section class="search-section">
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    class="search-input" 
+                    placeholder="Search for a word..."
+                    autocomplete="off"
+                >
+                <button class="search-btn" id="searchBtn">Search</button>
+                <button class="voice-btn" id="voiceBtn" title="Voice Search">🎤</button>
+            </div>
+
+            <!-- Suggestions Dropdown -->
+            <div id="suggestionsDropdown" class="suggestions-dropdown"></div>
+        </section>
+
+        <div class="main-content">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="sidebar-section">
+                    <h3>Recent Words</h3>
+                    <ul id="recentWordsList" class="words-list"></ul>
+                </div>
+                <div class="sidebar-section">
+                    <h3>Favorite Words</h3>
+                    <ul id="favoriteWordsList" class="words-list"></ul>
+                </div>
+            </aside>
+
+            <!-- Results Section -->
+            <main class="results-section">
+                <!-- Error Message -->
+                <div id="errorMessage" class="error-message"></div>
+
+                <!-- Loading Spinner -->
+                <div id="loadingSpinner" class="loading-spinner">
+                    <div class="spinner"></div>
+                    <p>Searching...</p>
+                </div>
+
+                <!-- Word Card -->
+                <article id="wordCard" class="word-card hidden">
+                    <!-- Header with word and audio -->
+                    <div class="word-header">
+                        <div class="word-title-section">
+                            <h2 id="wordTitle" class="word-title"></h2>
+                            <span id="pronunciation" class="pronunciation"></span>
+                        </div>
+                        <div class="word-actions">
+                            <button id="audioBtn" class="audio-btn" title="Pronounce">
+                                🔊
+                            </button>
+                            <button id="favoriteBtn" class="favorite-btn" title="Add to Favorites">
+                                ❤️
+                            </button>
+                            <button id="shareBtn" class="share-btn" title="Share">
+                                📤
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Part of Speech and Definition -->
+                    <div class="word-content">
+                        <div id="meaningsContainer" class="meanings-container"></div>
+                    </div>
+
+                    <!-- Etymology -->
+                    <div id="etymologySection" class="etymology-section hidden">
+                        <h3>Etymology</h3>
+                        <p id="etymologyText"></p>
+                    </div>
+
+                    <!-- Similar Words -->
+                    <div id="similarWordsSection" class="similar-words-section hidden">
+                        <h3>Similar Words</h3>
+                        <div id="similarWordsList" class="similar-words-list"></div>
+                    </div>
+
+                    <!-- Antonyms -->
+                    <div id="antonymsSection" class="antonyms-section hidden">
+                        <h3>Antonyms</h3>
+                        <div id="antonymsList" class="antonyms-list"></div>
+                    </div>
+
+                    <!-- Word Variants -->
+                    <div id="variantsSection" class="variants-section hidden">
+                        <h3>Word Variants</h3>
+                        <div id="variantsList" class="variants-list"></div>
+                    </div>
+
+                    <!-- Word Categories/Tags -->
+                    <div id="categoriesSection" class="categories-section hidden">
+                        <h3>Categories</h3>
+                        <div id="categoriesList" class="categories-list"></div>
+                    </div>
+                </article>
+
+                <!-- Welcome Screen -->
+                <div id="welcomeScreen" class="welcome-screen">
+                    <div class="welcome-content">
+                        <h2>Welcome to Dictionary</h2>
+                        <p>Start by searching for any English word to explore its definition, pronunciation, examples, and much more!</p>
+                        <div class="welcome-tips">
+                            <h4>Tips:</h4>
+                            <ul>
+                                <li>📝 Type a word to search</li>
+                                <li>🎤 Use voice search for quick lookup</li>
+                                <li>❤️ Save favorite words</li>
+                                <li>🔊 Listen to word pronunciation</li>
+                                <li>📖 Explore synonyms and antonyms</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 English Dictionary App. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
